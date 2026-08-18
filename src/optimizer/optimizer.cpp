@@ -473,6 +473,8 @@ void Optimizer::RunBuiltInOptimizers() {
 			propagated_statistics = true;
 			removed_expressions = propagator.HasRemovedExpressions();
 		});
+
+		RunOptimizer(OptimizerType::EXPRESSION_REWRITER, [&]() { rewriter.VisitOperator(*plan); });
 	}
 	if (propagated_statistics) {
 		MultiStageAggregateRewriter costed_rewriter(*this, AggregateRewritePolicy::COST_BASED, false, statistics_map);
