@@ -476,6 +476,20 @@ void Optimizer::RunBuiltInOptimizers() {
 
 		RunOptimizer(OptimizerType::EXPRESSION_REWRITER, [&]() { rewriter.VisitOperator(*plan); });
 
+		// perform filter pullup
+	        RunOptimizer(OptimizerType::FILTER_PULLUP, [&]() {
+        	        FilterPullup filter_pullup;
+                	plan = filter_pullup.Rewrite(std::move(plan));
+	        });
+
+        	// perform filter pushdown
+	        RunOptimizer(OptimizerType::FILTER_PUSHDOWN, [&]() {
+        	        FilterPushdown filter_pushdown(*this);
+                	unordered_set<TableIndex> top_bindings;
+	                filter_pushdown.CheckMarkToSemi(*plan, top_bindings);
+        	        plan = filter_pushdown.Rewrite(std::move(plan));
+	        });
+
 		// Pulls up empty results
 		RunOptimizer(OptimizerType::EMPTY_RESULT_PULLUP, [&]() {
 			EmptyResultPullup empty_result_pullup;
