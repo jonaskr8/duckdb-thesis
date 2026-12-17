@@ -2,7 +2,7 @@
 # description: ${DESCRIPTION}
 # group: [tpch]
 
-argument sf 1
+argument sf 100
 
 require tpcds
 
