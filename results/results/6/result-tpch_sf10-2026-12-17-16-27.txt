@@ -1,0 +1,1545 @@
+benchmark cache: isolated Base and PR directories
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.601333
+benchmark/tpch/sf10/q01.benchmark	2	0.596387
+benchmark/tpch/sf10/q01.benchmark	3	0.601170
+benchmark/tpch/sf10/q01.benchmark	4	0.598817
+benchmark/tpch/sf10/q01.benchmark	5	0.595133
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.609739
+benchmark/tpch/sf10/q01.benchmark	2	0.607427
+benchmark/tpch/sf10/q01.benchmark	3	0.617196
+benchmark/tpch/sf10/q01.benchmark	4	0.607152
+benchmark/tpch/sf10/q01.benchmark	5	0.608371
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.646021
+benchmark/tpch/sf10/q01.benchmark	2	0.631781
+benchmark/tpch/sf10/q01.benchmark	3	0.634250
+benchmark/tpch/sf10/q01.benchmark	4	0.659285
+benchmark/tpch/sf10/q01.benchmark	5	0.648128
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.621080
+benchmark/tpch/sf10/q01.benchmark	2	0.605027
+benchmark/tpch/sf10/q01.benchmark	3	0.607097
+benchmark/tpch/sf10/q01.benchmark	4	0.613185
+benchmark/tpch/sf10/q01.benchmark	5	0.620022
+
+initial: benchmark/tpch/sf10/q01.benchmark: 10 pairs | median change +3.5% | confirming with 30 pairs
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.612512
+benchmark/tpch/sf10/q01.benchmark	2	0.607130
+benchmark/tpch/sf10/q01.benchmark	3	0.603797
+benchmark/tpch/sf10/q01.benchmark	4	0.599529
+benchmark/tpch/sf10/q01.benchmark	5	0.598810
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.612043
+benchmark/tpch/sf10/q01.benchmark	2	0.602734
+benchmark/tpch/sf10/q01.benchmark	3	0.599773
+benchmark/tpch/sf10/q01.benchmark	4	0.597409
+benchmark/tpch/sf10/q01.benchmark	5	0.599694
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.615435
+benchmark/tpch/sf10/q01.benchmark	2	0.620261
+benchmark/tpch/sf10/q01.benchmark	3	0.635446
+benchmark/tpch/sf10/q01.benchmark	4	0.639367
+benchmark/tpch/sf10/q01.benchmark	5	0.625449
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.613352
+benchmark/tpch/sf10/q01.benchmark	2	0.600823
+benchmark/tpch/sf10/q01.benchmark	3	0.596676
+benchmark/tpch/sf10/q01.benchmark	4	0.590828
+benchmark/tpch/sf10/q01.benchmark	5	0.601608
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.621974
+benchmark/tpch/sf10/q01.benchmark	2	0.607196
+benchmark/tpch/sf10/q01.benchmark	3	0.608738
+benchmark/tpch/sf10/q01.benchmark	4	0.604866
+benchmark/tpch/sf10/q01.benchmark	5	0.613665
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.653962
+benchmark/tpch/sf10/q01.benchmark	2	0.649744
+benchmark/tpch/sf10/q01.benchmark	3	0.633699
+benchmark/tpch/sf10/q01.benchmark	4	0.664173
+benchmark/tpch/sf10/q01.benchmark	5	0.635187
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.596308
+benchmark/tpch/sf10/q01.benchmark	2	0.595967
+benchmark/tpch/sf10/q01.benchmark	3	0.624485
+benchmark/tpch/sf10/q01.benchmark	4	0.652427
+benchmark/tpch/sf10/q01.benchmark	5	0.629930
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.606728
+benchmark/tpch/sf10/q01.benchmark	2	0.625396
+benchmark/tpch/sf10/q01.benchmark	3	0.599962
+benchmark/tpch/sf10/q01.benchmark	4	0.604865
+benchmark/tpch/sf10/q01.benchmark	5	0.594493
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.630721
+benchmark/tpch/sf10/q01.benchmark	2	0.602299
+benchmark/tpch/sf10/q01.benchmark	3	0.601592
+benchmark/tpch/sf10/q01.benchmark	4	0.593623
+benchmark/tpch/sf10/q01.benchmark	5	0.608830
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.623386
+benchmark/tpch/sf10/q01.benchmark	2	0.637797
+benchmark/tpch/sf10/q01.benchmark	3	0.639891
+benchmark/tpch/sf10/q01.benchmark	4	0.623302
+benchmark/tpch/sf10/q01.benchmark	5	0.631360
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.645212
+benchmark/tpch/sf10/q01.benchmark	2	0.629491
+benchmark/tpch/sf10/q01.benchmark	3	0.660646
+benchmark/tpch/sf10/q01.benchmark	4	0.624867
+benchmark/tpch/sf10/q01.benchmark	5	0.637102
+
+name	run	timing
+benchmark/tpch/sf10/q01.benchmark	1	0.661508
+benchmark/tpch/sf10/q01.benchmark	2	0.633488
+benchmark/tpch/sf10/q01.benchmark	3	0.613761
+benchmark/tpch/sf10/q01.benchmark	4	0.637586
+benchmark/tpch/sf10/q01.benchmark	5	0.647197
+
+confirm: benchmark/tpch/sf10/q01.benchmark: 30 pairs | median change +3.8% | slower
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.054873
+benchmark/tpch/sf10/q02.benchmark	2	0.052852
+benchmark/tpch/sf10/q02.benchmark	3	0.052827
+benchmark/tpch/sf10/q02.benchmark	4	0.051953
+benchmark/tpch/sf10/q02.benchmark	5	0.052232
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.054024
+benchmark/tpch/sf10/q02.benchmark	2	0.053003
+benchmark/tpch/sf10/q02.benchmark	3	0.052517
+benchmark/tpch/sf10/q02.benchmark	4	0.052341
+benchmark/tpch/sf10/q02.benchmark	5	0.053088
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.060568
+benchmark/tpch/sf10/q02.benchmark	2	0.059459
+benchmark/tpch/sf10/q02.benchmark	3	0.061164
+benchmark/tpch/sf10/q02.benchmark	4	0.058849
+benchmark/tpch/sf10/q02.benchmark	5	0.058195
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.057972
+benchmark/tpch/sf10/q02.benchmark	2	0.056466
+benchmark/tpch/sf10/q02.benchmark	3	0.053266
+benchmark/tpch/sf10/q02.benchmark	4	0.054778
+benchmark/tpch/sf10/q02.benchmark	5	0.055740
+
+initial: benchmark/tpch/sf10/q02.benchmark: 10 pairs | median change +3.9% | confirming with 60 pairs
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.056497
+benchmark/tpch/sf10/q02.benchmark	2	0.055860
+benchmark/tpch/sf10/q02.benchmark	3	0.055908
+benchmark/tpch/sf10/q02.benchmark	4	0.054815
+benchmark/tpch/sf10/q02.benchmark	5	0.053311
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.061649
+benchmark/tpch/sf10/q02.benchmark	2	0.059331
+benchmark/tpch/sf10/q02.benchmark	3	0.059427
+benchmark/tpch/sf10/q02.benchmark	4	0.059257
+benchmark/tpch/sf10/q02.benchmark	5	0.060554
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.057538
+benchmark/tpch/sf10/q02.benchmark	2	0.056808
+benchmark/tpch/sf10/q02.benchmark	3	0.056476
+benchmark/tpch/sf10/q02.benchmark	4	0.057560
+benchmark/tpch/sf10/q02.benchmark	5	0.056648
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.051209
+benchmark/tpch/sf10/q02.benchmark	2	0.049829
+benchmark/tpch/sf10/q02.benchmark	3	0.051849
+benchmark/tpch/sf10/q02.benchmark	4	0.050007
+benchmark/tpch/sf10/q02.benchmark	5	0.049248
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.059012
+benchmark/tpch/sf10/q02.benchmark	2	0.057162
+benchmark/tpch/sf10/q02.benchmark	3	0.057661
+benchmark/tpch/sf10/q02.benchmark	4	0.053585
+benchmark/tpch/sf10/q02.benchmark	5	0.056752
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.061126
+benchmark/tpch/sf10/q02.benchmark	2	0.059742
+benchmark/tpch/sf10/q02.benchmark	3	0.059329
+benchmark/tpch/sf10/q02.benchmark	4	0.058709
+benchmark/tpch/sf10/q02.benchmark	5	0.060023
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.058237
+benchmark/tpch/sf10/q02.benchmark	2	0.056462
+benchmark/tpch/sf10/q02.benchmark	3	0.059505
+benchmark/tpch/sf10/q02.benchmark	4	0.055774
+benchmark/tpch/sf10/q02.benchmark	5	0.055971
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.054658
+benchmark/tpch/sf10/q02.benchmark	2	0.052366
+benchmark/tpch/sf10/q02.benchmark	3	0.052718
+benchmark/tpch/sf10/q02.benchmark	4	0.052426
+benchmark/tpch/sf10/q02.benchmark	5	0.051979
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.054287
+benchmark/tpch/sf10/q02.benchmark	2	0.053148
+benchmark/tpch/sf10/q02.benchmark	3	0.054083
+benchmark/tpch/sf10/q02.benchmark	4	0.057100
+benchmark/tpch/sf10/q02.benchmark	5	0.052787
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.057750
+benchmark/tpch/sf10/q02.benchmark	2	0.057061
+benchmark/tpch/sf10/q02.benchmark	3	0.056322
+benchmark/tpch/sf10/q02.benchmark	4	0.056149
+benchmark/tpch/sf10/q02.benchmark	5	0.056126
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.062207
+benchmark/tpch/sf10/q02.benchmark	2	0.059742
+benchmark/tpch/sf10/q02.benchmark	3	0.059616
+benchmark/tpch/sf10/q02.benchmark	4	0.063507
+benchmark/tpch/sf10/q02.benchmark	5	0.058382
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.058408
+benchmark/tpch/sf10/q02.benchmark	2	0.057009
+benchmark/tpch/sf10/q02.benchmark	3	0.057021
+benchmark/tpch/sf10/q02.benchmark	4	0.055974
+benchmark/tpch/sf10/q02.benchmark	5	0.054945
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.056691
+benchmark/tpch/sf10/q02.benchmark	2	0.056906
+benchmark/tpch/sf10/q02.benchmark	3	0.056882
+benchmark/tpch/sf10/q02.benchmark	4	0.055640
+benchmark/tpch/sf10/q02.benchmark	5	0.055850
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.060369
+benchmark/tpch/sf10/q02.benchmark	2	0.061650
+benchmark/tpch/sf10/q02.benchmark	3	0.057347
+benchmark/tpch/sf10/q02.benchmark	4	0.059958
+benchmark/tpch/sf10/q02.benchmark	5	0.057644
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.063591
+benchmark/tpch/sf10/q02.benchmark	2	0.060273
+benchmark/tpch/sf10/q02.benchmark	3	0.059222
+benchmark/tpch/sf10/q02.benchmark	4	0.060944
+benchmark/tpch/sf10/q02.benchmark	5	0.061771
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.055136
+benchmark/tpch/sf10/q02.benchmark	2	0.052298
+benchmark/tpch/sf10/q02.benchmark	3	0.053049
+benchmark/tpch/sf10/q02.benchmark	4	0.053051
+benchmark/tpch/sf10/q02.benchmark	5	0.051937
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.055965
+benchmark/tpch/sf10/q02.benchmark	2	0.054090
+benchmark/tpch/sf10/q02.benchmark	3	0.054211
+benchmark/tpch/sf10/q02.benchmark	4	0.053292
+benchmark/tpch/sf10/q02.benchmark	5	0.053569
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.057620
+benchmark/tpch/sf10/q02.benchmark	2	0.057498
+benchmark/tpch/sf10/q02.benchmark	3	0.057082
+benchmark/tpch/sf10/q02.benchmark	4	0.055740
+benchmark/tpch/sf10/q02.benchmark	5	0.056365
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.056068
+benchmark/tpch/sf10/q02.benchmark	2	0.055158
+benchmark/tpch/sf10/q02.benchmark	3	0.054462
+benchmark/tpch/sf10/q02.benchmark	4	0.054900
+benchmark/tpch/sf10/q02.benchmark	5	0.054974
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.050084
+benchmark/tpch/sf10/q02.benchmark	2	0.049075
+benchmark/tpch/sf10/q02.benchmark	3	0.049158
+benchmark/tpch/sf10/q02.benchmark	4	0.048258
+benchmark/tpch/sf10/q02.benchmark	5	0.048860
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.052760
+benchmark/tpch/sf10/q02.benchmark	2	0.050216
+benchmark/tpch/sf10/q02.benchmark	3	0.050554
+benchmark/tpch/sf10/q02.benchmark	4	0.050540
+benchmark/tpch/sf10/q02.benchmark	5	0.050173
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.061159
+benchmark/tpch/sf10/q02.benchmark	2	0.058892
+benchmark/tpch/sf10/q02.benchmark	3	0.058976
+benchmark/tpch/sf10/q02.benchmark	4	0.058228
+benchmark/tpch/sf10/q02.benchmark	5	0.058227
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.057135
+benchmark/tpch/sf10/q02.benchmark	2	0.056613
+benchmark/tpch/sf10/q02.benchmark	3	0.055724
+benchmark/tpch/sf10/q02.benchmark	4	0.054898
+benchmark/tpch/sf10/q02.benchmark	5	0.055022
+
+name	run	timing
+benchmark/tpch/sf10/q02.benchmark	1	0.058214
+benchmark/tpch/sf10/q02.benchmark	2	0.054898
+benchmark/tpch/sf10/q02.benchmark	3	0.053868
+benchmark/tpch/sf10/q02.benchmark	4	0.056957
+benchmark/tpch/sf10/q02.benchmark	5	0.054234
+
+confirm: benchmark/tpch/sf10/q02.benchmark: 60 pairs | median change +7.4% | slower
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.496675
+benchmark/tpch/sf10/q03.benchmark	2	0.476665
+benchmark/tpch/sf10/q03.benchmark	3	0.474954
+benchmark/tpch/sf10/q03.benchmark	4	0.472598
+benchmark/tpch/sf10/q03.benchmark	5	0.473798
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.489473
+benchmark/tpch/sf10/q03.benchmark	2	0.499532
+benchmark/tpch/sf10/q03.benchmark	3	0.492576
+benchmark/tpch/sf10/q03.benchmark	4	0.491022
+benchmark/tpch/sf10/q03.benchmark	5	0.493359
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.482013
+benchmark/tpch/sf10/q03.benchmark	2	0.494366
+benchmark/tpch/sf10/q03.benchmark	3	0.477108
+benchmark/tpch/sf10/q03.benchmark	4	0.479472
+benchmark/tpch/sf10/q03.benchmark	5	0.479582
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.482679
+benchmark/tpch/sf10/q03.benchmark	2	0.463766
+benchmark/tpch/sf10/q03.benchmark	3	0.451193
+benchmark/tpch/sf10/q03.benchmark	4	0.458920
+benchmark/tpch/sf10/q03.benchmark	5	0.450848
+
+initial: benchmark/tpch/sf10/q03.benchmark: 10 pairs | median change +3.6% | confirming with 30 pairs
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.419181
+benchmark/tpch/sf10/q03.benchmark	2	0.415161
+benchmark/tpch/sf10/q03.benchmark	3	0.415222
+benchmark/tpch/sf10/q03.benchmark	4	0.414738
+benchmark/tpch/sf10/q03.benchmark	5	0.415148
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.479925
+benchmark/tpch/sf10/q03.benchmark	2	0.458158
+benchmark/tpch/sf10/q03.benchmark	3	0.453715
+benchmark/tpch/sf10/q03.benchmark	4	0.455748
+benchmark/tpch/sf10/q03.benchmark	5	0.461292
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.436931
+benchmark/tpch/sf10/q03.benchmark	2	0.429586
+benchmark/tpch/sf10/q03.benchmark	3	0.436124
+benchmark/tpch/sf10/q03.benchmark	4	0.437755
+benchmark/tpch/sf10/q03.benchmark	5	0.440500
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.485995
+benchmark/tpch/sf10/q03.benchmark	2	0.482960
+benchmark/tpch/sf10/q03.benchmark	3	0.486944
+benchmark/tpch/sf10/q03.benchmark	4	0.483071
+benchmark/tpch/sf10/q03.benchmark	5	0.476474
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.483171
+benchmark/tpch/sf10/q03.benchmark	2	0.478860
+benchmark/tpch/sf10/q03.benchmark	3	0.486861
+benchmark/tpch/sf10/q03.benchmark	4	0.478297
+benchmark/tpch/sf10/q03.benchmark	5	0.476781
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.481989
+benchmark/tpch/sf10/q03.benchmark	2	0.473350
+benchmark/tpch/sf10/q03.benchmark	3	0.471273
+benchmark/tpch/sf10/q03.benchmark	4	0.473290
+benchmark/tpch/sf10/q03.benchmark	5	0.468877
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.468448
+benchmark/tpch/sf10/q03.benchmark	2	0.468844
+benchmark/tpch/sf10/q03.benchmark	3	0.458580
+benchmark/tpch/sf10/q03.benchmark	4	0.457754
+benchmark/tpch/sf10/q03.benchmark	5	0.456239
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.461244
+benchmark/tpch/sf10/q03.benchmark	2	0.468208
+benchmark/tpch/sf10/q03.benchmark	3	0.453500
+benchmark/tpch/sf10/q03.benchmark	4	0.444951
+benchmark/tpch/sf10/q03.benchmark	5	0.454209
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.470649
+benchmark/tpch/sf10/q03.benchmark	2	0.465682
+benchmark/tpch/sf10/q03.benchmark	3	0.475399
+benchmark/tpch/sf10/q03.benchmark	4	0.476628
+benchmark/tpch/sf10/q03.benchmark	5	0.472841
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.424152
+benchmark/tpch/sf10/q03.benchmark	2	0.425704
+benchmark/tpch/sf10/q03.benchmark	3	0.420946
+benchmark/tpch/sf10/q03.benchmark	4	0.421043
+benchmark/tpch/sf10/q03.benchmark	5	0.428422
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.468587
+benchmark/tpch/sf10/q03.benchmark	2	0.471062
+benchmark/tpch/sf10/q03.benchmark	3	0.464556
+benchmark/tpch/sf10/q03.benchmark	4	0.456300
+benchmark/tpch/sf10/q03.benchmark	5	0.455144
+
+name	run	timing
+benchmark/tpch/sf10/q03.benchmark	1	0.474166
+benchmark/tpch/sf10/q03.benchmark	2	0.469003
+benchmark/tpch/sf10/q03.benchmark	3	0.470053
+benchmark/tpch/sf10/q03.benchmark	4	0.479168
+benchmark/tpch/sf10/q03.benchmark	5	0.475634
+
+confirm: benchmark/tpch/sf10/q03.benchmark: 30 pairs | median change -3.5% | faster
+name	run	timing
+benchmark/tpch/sf10/q04.benchmark	1	0.391921
+benchmark/tpch/sf10/q04.benchmark	2	0.391848
+benchmark/tpch/sf10/q04.benchmark	3	0.389835
+benchmark/tpch/sf10/q04.benchmark	4	0.392695
+benchmark/tpch/sf10/q04.benchmark	5	0.387311
+
+name	run	timing
+benchmark/tpch/sf10/q04.benchmark	1	0.395556
+benchmark/tpch/sf10/q04.benchmark	2	0.388196
+benchmark/tpch/sf10/q04.benchmark	3	0.386459
+benchmark/tpch/sf10/q04.benchmark	4	0.389659
+benchmark/tpch/sf10/q04.benchmark	5	0.385857
+
+name	run	timing
+benchmark/tpch/sf10/q04.benchmark	1	0.385148
+benchmark/tpch/sf10/q04.benchmark	2	0.388451
+benchmark/tpch/sf10/q04.benchmark	3	0.373110
+benchmark/tpch/sf10/q04.benchmark	4	0.377844
+benchmark/tpch/sf10/q04.benchmark	5	0.382117
+
+name	run	timing
+benchmark/tpch/sf10/q04.benchmark	1	0.389872
+benchmark/tpch/sf10/q04.benchmark	2	0.394647
+benchmark/tpch/sf10/q04.benchmark	3	0.391842
+benchmark/tpch/sf10/q04.benchmark	4	0.383001
+benchmark/tpch/sf10/q04.benchmark	5	0.393026
+
+initial: benchmark/tpch/sf10/q04.benchmark: 10 pairs | median change -1.5% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q05.benchmark	1	0.469183
+benchmark/tpch/sf10/q05.benchmark	2	0.470105
+benchmark/tpch/sf10/q05.benchmark	3	0.475867
+benchmark/tpch/sf10/q05.benchmark	4	0.475564
+benchmark/tpch/sf10/q05.benchmark	5	0.478529
+
+name	run	timing
+benchmark/tpch/sf10/q05.benchmark	1	0.458427
+benchmark/tpch/sf10/q05.benchmark	2	0.447313
+benchmark/tpch/sf10/q05.benchmark	3	0.446405
+benchmark/tpch/sf10/q05.benchmark	4	0.444351
+benchmark/tpch/sf10/q05.benchmark	5	0.451436
+
+name	run	timing
+benchmark/tpch/sf10/q05.benchmark	1	0.448514
+benchmark/tpch/sf10/q05.benchmark	2	0.447883
+benchmark/tpch/sf10/q05.benchmark	3	0.467014
+benchmark/tpch/sf10/q05.benchmark	4	0.468353
+benchmark/tpch/sf10/q05.benchmark	5	0.460059
+
+name	run	timing
+benchmark/tpch/sf10/q05.benchmark	1	0.435022
+benchmark/tpch/sf10/q05.benchmark	2	0.428243
+benchmark/tpch/sf10/q05.benchmark	3	0.425706
+benchmark/tpch/sf10/q05.benchmark	4	0.428028
+benchmark/tpch/sf10/q05.benchmark	5	0.420250
+
+initial: benchmark/tpch/sf10/q05.benchmark: 10 pairs | median change -0.5% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q06.benchmark	1	0.193504
+benchmark/tpch/sf10/q06.benchmark	2	0.197654
+benchmark/tpch/sf10/q06.benchmark	3	0.187422
+benchmark/tpch/sf10/q06.benchmark	4	0.185981
+benchmark/tpch/sf10/q06.benchmark	5	0.197454
+
+name	run	timing
+benchmark/tpch/sf10/q06.benchmark	1	0.192615
+benchmark/tpch/sf10/q06.benchmark	2	0.191035
+benchmark/tpch/sf10/q06.benchmark	3	0.182425
+benchmark/tpch/sf10/q06.benchmark	4	0.189261
+benchmark/tpch/sf10/q06.benchmark	5	0.195815
+
+name	run	timing
+benchmark/tpch/sf10/q06.benchmark	1	0.194897
+benchmark/tpch/sf10/q06.benchmark	2	0.189980
+benchmark/tpch/sf10/q06.benchmark	3	0.201584
+benchmark/tpch/sf10/q06.benchmark	4	0.199881
+benchmark/tpch/sf10/q06.benchmark	5	0.194820
+
+name	run	timing
+benchmark/tpch/sf10/q06.benchmark	1	0.192515
+benchmark/tpch/sf10/q06.benchmark	2	0.189147
+benchmark/tpch/sf10/q06.benchmark	3	0.190661
+benchmark/tpch/sf10/q06.benchmark	4	0.189219
+benchmark/tpch/sf10/q06.benchmark	5	0.200625
+
+initial: benchmark/tpch/sf10/q06.benchmark: 10 pairs | median change +1.1% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.475030
+benchmark/tpch/sf10/q07.benchmark	2	0.444644
+benchmark/tpch/sf10/q07.benchmark	3	0.423658
+benchmark/tpch/sf10/q07.benchmark	4	0.422615
+benchmark/tpch/sf10/q07.benchmark	5	0.426387
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.455999
+benchmark/tpch/sf10/q07.benchmark	2	0.452223
+benchmark/tpch/sf10/q07.benchmark	3	0.453346
+benchmark/tpch/sf10/q07.benchmark	4	0.434691
+benchmark/tpch/sf10/q07.benchmark	5	0.438878
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.462406
+benchmark/tpch/sf10/q07.benchmark	2	0.451564
+benchmark/tpch/sf10/q07.benchmark	3	0.451184
+benchmark/tpch/sf10/q07.benchmark	4	0.453572
+benchmark/tpch/sf10/q07.benchmark	5	0.456056
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.433785
+benchmark/tpch/sf10/q07.benchmark	2	0.419316
+benchmark/tpch/sf10/q07.benchmark	3	0.413260
+benchmark/tpch/sf10/q07.benchmark	4	0.420288
+benchmark/tpch/sf10/q07.benchmark	5	0.411466
+
+initial: benchmark/tpch/sf10/q07.benchmark: 10 pairs | median change +7.0% | confirming with 30 pairs
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.461942
+benchmark/tpch/sf10/q07.benchmark	2	0.452937
+benchmark/tpch/sf10/q07.benchmark	3	0.456666
+benchmark/tpch/sf10/q07.benchmark	4	0.448117
+benchmark/tpch/sf10/q07.benchmark	5	0.454658
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.433063
+benchmark/tpch/sf10/q07.benchmark	2	0.431380
+benchmark/tpch/sf10/q07.benchmark	3	0.425396
+benchmark/tpch/sf10/q07.benchmark	4	0.423914
+benchmark/tpch/sf10/q07.benchmark	5	0.420688
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.441452
+benchmark/tpch/sf10/q07.benchmark	2	0.430628
+benchmark/tpch/sf10/q07.benchmark	3	0.430425
+benchmark/tpch/sf10/q07.benchmark	4	0.432431
+benchmark/tpch/sf10/q07.benchmark	5	0.437385
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.467634
+benchmark/tpch/sf10/q07.benchmark	2	0.456880
+benchmark/tpch/sf10/q07.benchmark	3	0.451854
+benchmark/tpch/sf10/q07.benchmark	4	0.456450
+benchmark/tpch/sf10/q07.benchmark	5	0.460783
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.448359
+benchmark/tpch/sf10/q07.benchmark	2	0.438630
+benchmark/tpch/sf10/q07.benchmark	3	0.440735
+benchmark/tpch/sf10/q07.benchmark	4	0.438730
+benchmark/tpch/sf10/q07.benchmark	5	0.435007
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.465135
+benchmark/tpch/sf10/q07.benchmark	2	0.450892
+benchmark/tpch/sf10/q07.benchmark	3	0.457301
+benchmark/tpch/sf10/q07.benchmark	4	0.455377
+benchmark/tpch/sf10/q07.benchmark	5	0.454771
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.465281
+benchmark/tpch/sf10/q07.benchmark	2	0.454865
+benchmark/tpch/sf10/q07.benchmark	3	0.455159
+benchmark/tpch/sf10/q07.benchmark	4	0.461167
+benchmark/tpch/sf10/q07.benchmark	5	0.453801
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.460173
+benchmark/tpch/sf10/q07.benchmark	2	0.450160
+benchmark/tpch/sf10/q07.benchmark	3	0.455174
+benchmark/tpch/sf10/q07.benchmark	4	0.446074
+benchmark/tpch/sf10/q07.benchmark	5	0.448254
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.418825
+benchmark/tpch/sf10/q07.benchmark	2	0.412360
+benchmark/tpch/sf10/q07.benchmark	3	0.413586
+benchmark/tpch/sf10/q07.benchmark	4	0.412082
+benchmark/tpch/sf10/q07.benchmark	5	0.415460
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.444292
+benchmark/tpch/sf10/q07.benchmark	2	0.434736
+benchmark/tpch/sf10/q07.benchmark	3	0.435037
+benchmark/tpch/sf10/q07.benchmark	4	0.431803
+benchmark/tpch/sf10/q07.benchmark	5	0.432897
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.448312
+benchmark/tpch/sf10/q07.benchmark	2	0.441799
+benchmark/tpch/sf10/q07.benchmark	3	0.441507
+benchmark/tpch/sf10/q07.benchmark	4	0.439901
+benchmark/tpch/sf10/q07.benchmark	5	0.438795
+
+name	run	timing
+benchmark/tpch/sf10/q07.benchmark	1	0.428659
+benchmark/tpch/sf10/q07.benchmark	2	0.425339
+benchmark/tpch/sf10/q07.benchmark	3	0.427285
+benchmark/tpch/sf10/q07.benchmark	4	0.423999
+benchmark/tpch/sf10/q07.benchmark	5	0.425058
+
+confirm: benchmark/tpch/sf10/q07.benchmark: 30 pairs | median change -1.4% | within ±3%; no change
+name	run	timing
+benchmark/tpch/sf10/q08.benchmark	1	0.400358
+benchmark/tpch/sf10/q08.benchmark	2	0.384478
+benchmark/tpch/sf10/q08.benchmark	3	0.389386
+benchmark/tpch/sf10/q08.benchmark	4	0.393306
+benchmark/tpch/sf10/q08.benchmark	5	0.400452
+
+name	run	timing
+benchmark/tpch/sf10/q08.benchmark	1	0.403174
+benchmark/tpch/sf10/q08.benchmark	2	0.395165
+benchmark/tpch/sf10/q08.benchmark	3	0.398575
+benchmark/tpch/sf10/q08.benchmark	4	0.394623
+benchmark/tpch/sf10/q08.benchmark	5	0.396089
+
+name	run	timing
+benchmark/tpch/sf10/q08.benchmark	1	0.404065
+benchmark/tpch/sf10/q08.benchmark	2	0.387891
+benchmark/tpch/sf10/q08.benchmark	3	0.385601
+benchmark/tpch/sf10/q08.benchmark	4	0.384367
+benchmark/tpch/sf10/q08.benchmark	5	0.382802
+
+name	run	timing
+benchmark/tpch/sf10/q08.benchmark	1	0.401632
+benchmark/tpch/sf10/q08.benchmark	2	0.389804
+benchmark/tpch/sf10/q08.benchmark	3	0.389423
+benchmark/tpch/sf10/q08.benchmark	4	0.375676
+benchmark/tpch/sf10/q08.benchmark	5	0.373205
+
+initial: benchmark/tpch/sf10/q08.benchmark: 10 pairs | median change +1.4% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.719328
+benchmark/tpch/sf10/q09.benchmark	2	1.781595
+benchmark/tpch/sf10/q09.benchmark	3	1.770488
+benchmark/tpch/sf10/q09.benchmark	4	1.828019
+benchmark/tpch/sf10/q09.benchmark	5	1.760324
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.987456
+benchmark/tpch/sf10/q09.benchmark	2	1.974603
+benchmark/tpch/sf10/q09.benchmark	3	2.019879
+benchmark/tpch/sf10/q09.benchmark	4	2.044817
+benchmark/tpch/sf10/q09.benchmark	5	2.044129
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	2.054448
+benchmark/tpch/sf10/q09.benchmark	2	1.877499
+benchmark/tpch/sf10/q09.benchmark	3	1.910739
+benchmark/tpch/sf10/q09.benchmark	4	1.886549
+benchmark/tpch/sf10/q09.benchmark	5	1.900918
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.728092
+benchmark/tpch/sf10/q09.benchmark	2	1.733308
+benchmark/tpch/sf10/q09.benchmark	3	1.745825
+benchmark/tpch/sf10/q09.benchmark	4	1.742749
+benchmark/tpch/sf10/q09.benchmark	5	1.730900
+
+initial: benchmark/tpch/sf10/q09.benchmark: 10 pairs | median change +13.6% | confirming with 30 pairs
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.725236
+benchmark/tpch/sf10/q09.benchmark	2	1.706572
+benchmark/tpch/sf10/q09.benchmark	3	1.718024
+benchmark/tpch/sf10/q09.benchmark	4	1.745974
+benchmark/tpch/sf10/q09.benchmark	5	1.725396
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.964703
+benchmark/tpch/sf10/q09.benchmark	2	1.975453
+benchmark/tpch/sf10/q09.benchmark	3	2.002436
+benchmark/tpch/sf10/q09.benchmark	4	1.998099
+benchmark/tpch/sf10/q09.benchmark	5	1.990719
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.980832
+benchmark/tpch/sf10/q09.benchmark	2	1.987671
+benchmark/tpch/sf10/q09.benchmark	3	1.981706
+benchmark/tpch/sf10/q09.benchmark	4	2.002159
+benchmark/tpch/sf10/q09.benchmark	5	2.013715
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.639481
+benchmark/tpch/sf10/q09.benchmark	2	1.632976
+benchmark/tpch/sf10/q09.benchmark	3	1.647070
+benchmark/tpch/sf10/q09.benchmark	4	1.639536
+benchmark/tpch/sf10/q09.benchmark	5	1.655983
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.683505
+benchmark/tpch/sf10/q09.benchmark	2	1.682755
+benchmark/tpch/sf10/q09.benchmark	3	1.682329
+benchmark/tpch/sf10/q09.benchmark	4	1.677002
+benchmark/tpch/sf10/q09.benchmark	5	1.687366
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.978700
+benchmark/tpch/sf10/q09.benchmark	2	1.995537
+benchmark/tpch/sf10/q09.benchmark	3	1.996599
+benchmark/tpch/sf10/q09.benchmark	4	2.017235
+benchmark/tpch/sf10/q09.benchmark	5	2.020233
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.975039
+benchmark/tpch/sf10/q09.benchmark	2	1.964989
+benchmark/tpch/sf10/q09.benchmark	3	2.004863
+benchmark/tpch/sf10/q09.benchmark	4	2.002605
+benchmark/tpch/sf10/q09.benchmark	5	2.015890
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.697353
+benchmark/tpch/sf10/q09.benchmark	2	1.693257
+benchmark/tpch/sf10/q09.benchmark	3	1.689420
+benchmark/tpch/sf10/q09.benchmark	4	1.691528
+benchmark/tpch/sf10/q09.benchmark	5	1.717511
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.692071
+benchmark/tpch/sf10/q09.benchmark	2	1.692031
+benchmark/tpch/sf10/q09.benchmark	3	1.708145
+benchmark/tpch/sf10/q09.benchmark	4	1.693618
+benchmark/tpch/sf10/q09.benchmark	5	1.701848
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.963325
+benchmark/tpch/sf10/q09.benchmark	2	1.971618
+benchmark/tpch/sf10/q09.benchmark	3	1.955995
+benchmark/tpch/sf10/q09.benchmark	4	1.996334
+benchmark/tpch/sf10/q09.benchmark	5	1.976670
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	2.001842
+benchmark/tpch/sf10/q09.benchmark	2	2.010954
+benchmark/tpch/sf10/q09.benchmark	3	2.099994
+benchmark/tpch/sf10/q09.benchmark	4	2.115833
+benchmark/tpch/sf10/q09.benchmark	5	2.340193
+
+name	run	timing
+benchmark/tpch/sf10/q09.benchmark	1	1.683189
+benchmark/tpch/sf10/q09.benchmark	2	1.697448
+benchmark/tpch/sf10/q09.benchmark	3	1.685972
+benchmark/tpch/sf10/q09.benchmark	4	1.703620
+benchmark/tpch/sf10/q09.benchmark	5	1.688967
+
+confirm: benchmark/tpch/sf10/q09.benchmark: 30 pairs | median change +18.0% | regression
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.686900
+benchmark/tpch/sf10/q10.benchmark	2	0.652119
+benchmark/tpch/sf10/q10.benchmark	3	0.652916
+benchmark/tpch/sf10/q10.benchmark	4	0.653347
+benchmark/tpch/sf10/q10.benchmark	5	0.653529
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.856420
+benchmark/tpch/sf10/q10.benchmark	2	0.853576
+benchmark/tpch/sf10/q10.benchmark	3	0.849826
+benchmark/tpch/sf10/q10.benchmark	4	0.851096
+benchmark/tpch/sf10/q10.benchmark	5	0.847335
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.862906
+benchmark/tpch/sf10/q10.benchmark	2	0.861039
+benchmark/tpch/sf10/q10.benchmark	3	0.862328
+benchmark/tpch/sf10/q10.benchmark	4	0.858360
+benchmark/tpch/sf10/q10.benchmark	5	0.858292
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.672278
+benchmark/tpch/sf10/q10.benchmark	2	0.656452
+benchmark/tpch/sf10/q10.benchmark	3	0.653828
+benchmark/tpch/sf10/q10.benchmark	4	0.648154
+benchmark/tpch/sf10/q10.benchmark	5	0.651735
+
+initial: benchmark/tpch/sf10/q10.benchmark: 10 pairs | median change +31.2% | confirming with 30 pairs
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.685235
+benchmark/tpch/sf10/q10.benchmark	2	0.654485
+benchmark/tpch/sf10/q10.benchmark	3	0.652479
+benchmark/tpch/sf10/q10.benchmark	4	0.653629
+benchmark/tpch/sf10/q10.benchmark	5	0.648536
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.854887
+benchmark/tpch/sf10/q10.benchmark	2	0.843639
+benchmark/tpch/sf10/q10.benchmark	3	0.850951
+benchmark/tpch/sf10/q10.benchmark	4	0.850049
+benchmark/tpch/sf10/q10.benchmark	5	0.854410
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.861507
+benchmark/tpch/sf10/q10.benchmark	2	0.869365
+benchmark/tpch/sf10/q10.benchmark	3	0.858494
+benchmark/tpch/sf10/q10.benchmark	4	0.860648
+benchmark/tpch/sf10/q10.benchmark	5	0.860500
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.717345
+benchmark/tpch/sf10/q10.benchmark	2	0.698417
+benchmark/tpch/sf10/q10.benchmark	3	0.666272
+benchmark/tpch/sf10/q10.benchmark	4	0.659999
+benchmark/tpch/sf10/q10.benchmark	5	0.653790
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.683000
+benchmark/tpch/sf10/q10.benchmark	2	0.652683
+benchmark/tpch/sf10/q10.benchmark	3	0.651353
+benchmark/tpch/sf10/q10.benchmark	4	0.655716
+benchmark/tpch/sf10/q10.benchmark	5	0.653892
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.863884
+benchmark/tpch/sf10/q10.benchmark	2	0.858951
+benchmark/tpch/sf10/q10.benchmark	3	0.863107
+benchmark/tpch/sf10/q10.benchmark	4	0.857951
+benchmark/tpch/sf10/q10.benchmark	5	0.860330
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.849815
+benchmark/tpch/sf10/q10.benchmark	2	0.867179
+benchmark/tpch/sf10/q10.benchmark	3	0.862709
+benchmark/tpch/sf10/q10.benchmark	4	0.863137
+benchmark/tpch/sf10/q10.benchmark	5	0.860851
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.682469
+benchmark/tpch/sf10/q10.benchmark	2	0.645379
+benchmark/tpch/sf10/q10.benchmark	3	0.654336
+benchmark/tpch/sf10/q10.benchmark	4	0.643319
+benchmark/tpch/sf10/q10.benchmark	5	0.647670
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.674633
+benchmark/tpch/sf10/q10.benchmark	2	0.647974
+benchmark/tpch/sf10/q10.benchmark	3	0.645730
+benchmark/tpch/sf10/q10.benchmark	4	0.645942
+benchmark/tpch/sf10/q10.benchmark	5	0.650631
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.902929
+benchmark/tpch/sf10/q10.benchmark	2	0.866808
+benchmark/tpch/sf10/q10.benchmark	3	0.867119
+benchmark/tpch/sf10/q10.benchmark	4	0.876618
+benchmark/tpch/sf10/q10.benchmark	5	0.864976
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.869130
+benchmark/tpch/sf10/q10.benchmark	2	0.854437
+benchmark/tpch/sf10/q10.benchmark	3	0.861348
+benchmark/tpch/sf10/q10.benchmark	4	0.855067
+benchmark/tpch/sf10/q10.benchmark	5	0.858297
+
+name	run	timing
+benchmark/tpch/sf10/q10.benchmark	1	0.657676
+benchmark/tpch/sf10/q10.benchmark	2	0.638961
+benchmark/tpch/sf10/q10.benchmark	3	0.645246
+benchmark/tpch/sf10/q10.benchmark	4	0.638807
+benchmark/tpch/sf10/q10.benchmark	5	0.643761
+
+confirm: benchmark/tpch/sf10/q10.benchmark: 30 pairs | median change +31.8% | regression
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.087773
+benchmark/tpch/sf10/q11.benchmark	2	0.087573
+benchmark/tpch/sf10/q11.benchmark	3	0.088442
+benchmark/tpch/sf10/q11.benchmark	4	0.092360
+benchmark/tpch/sf10/q11.benchmark	5	0.090426
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.083699
+benchmark/tpch/sf10/q11.benchmark	2	0.084770
+benchmark/tpch/sf10/q11.benchmark	3	0.082288
+benchmark/tpch/sf10/q11.benchmark	4	0.083639
+benchmark/tpch/sf10/q11.benchmark	5	0.083203
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.082579
+benchmark/tpch/sf10/q11.benchmark	2	0.081733
+benchmark/tpch/sf10/q11.benchmark	3	0.081903
+benchmark/tpch/sf10/q11.benchmark	4	0.084965
+benchmark/tpch/sf10/q11.benchmark	5	0.081700
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.087977
+benchmark/tpch/sf10/q11.benchmark	2	0.088802
+benchmark/tpch/sf10/q11.benchmark	3	0.085616
+benchmark/tpch/sf10/q11.benchmark	4	0.087845
+benchmark/tpch/sf10/q11.benchmark	5	0.086599
+
+initial: benchmark/tpch/sf10/q11.benchmark: 10 pairs | median change -5.7% | confirming with 40 pairs
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.088293
+benchmark/tpch/sf10/q11.benchmark	2	0.087157
+benchmark/tpch/sf10/q11.benchmark	3	0.088311
+benchmark/tpch/sf10/q11.benchmark	4	0.090366
+benchmark/tpch/sf10/q11.benchmark	5	0.086446
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.080744
+benchmark/tpch/sf10/q11.benchmark	2	0.080616
+benchmark/tpch/sf10/q11.benchmark	3	0.079310
+benchmark/tpch/sf10/q11.benchmark	4	0.080771
+benchmark/tpch/sf10/q11.benchmark	5	0.085019
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.082511
+benchmark/tpch/sf10/q11.benchmark	2	0.082166
+benchmark/tpch/sf10/q11.benchmark	3	0.081832
+benchmark/tpch/sf10/q11.benchmark	4	0.085227
+benchmark/tpch/sf10/q11.benchmark	5	0.081222
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.084529
+benchmark/tpch/sf10/q11.benchmark	2	0.085064
+benchmark/tpch/sf10/q11.benchmark	3	0.085311
+benchmark/tpch/sf10/q11.benchmark	4	0.085441
+benchmark/tpch/sf10/q11.benchmark	5	0.084305
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.089992
+benchmark/tpch/sf10/q11.benchmark	2	0.090532
+benchmark/tpch/sf10/q11.benchmark	3	0.090824
+benchmark/tpch/sf10/q11.benchmark	4	0.088399
+benchmark/tpch/sf10/q11.benchmark	5	0.087878
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.082887
+benchmark/tpch/sf10/q11.benchmark	2	0.081060
+benchmark/tpch/sf10/q11.benchmark	3	0.080826
+benchmark/tpch/sf10/q11.benchmark	4	0.083425
+benchmark/tpch/sf10/q11.benchmark	5	0.082795
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.082611
+benchmark/tpch/sf10/q11.benchmark	2	0.082310
+benchmark/tpch/sf10/q11.benchmark	3	0.081851
+benchmark/tpch/sf10/q11.benchmark	4	0.084512
+benchmark/tpch/sf10/q11.benchmark	5	0.082417
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.090405
+benchmark/tpch/sf10/q11.benchmark	2	0.089985
+benchmark/tpch/sf10/q11.benchmark	3	0.088090
+benchmark/tpch/sf10/q11.benchmark	4	0.091227
+benchmark/tpch/sf10/q11.benchmark	5	0.087305
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.085153
+benchmark/tpch/sf10/q11.benchmark	2	0.083514
+benchmark/tpch/sf10/q11.benchmark	3	0.085064
+benchmark/tpch/sf10/q11.benchmark	4	0.087397
+benchmark/tpch/sf10/q11.benchmark	5	0.083942
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.082238
+benchmark/tpch/sf10/q11.benchmark	2	0.081661
+benchmark/tpch/sf10/q11.benchmark	3	0.082222
+benchmark/tpch/sf10/q11.benchmark	4	0.083151
+benchmark/tpch/sf10/q11.benchmark	5	0.083954
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.083936
+benchmark/tpch/sf10/q11.benchmark	2	0.082033
+benchmark/tpch/sf10/q11.benchmark	3	0.084562
+benchmark/tpch/sf10/q11.benchmark	4	0.083407
+benchmark/tpch/sf10/q11.benchmark	5	0.083073
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.092547
+benchmark/tpch/sf10/q11.benchmark	2	0.088665
+benchmark/tpch/sf10/q11.benchmark	3	0.090075
+benchmark/tpch/sf10/q11.benchmark	4	0.092359
+benchmark/tpch/sf10/q11.benchmark	5	0.088778
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.087941
+benchmark/tpch/sf10/q11.benchmark	2	0.086873
+benchmark/tpch/sf10/q11.benchmark	3	0.089582
+benchmark/tpch/sf10/q11.benchmark	4	0.088264
+benchmark/tpch/sf10/q11.benchmark	5	0.088654
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.082690
+benchmark/tpch/sf10/q11.benchmark	2	0.081373
+benchmark/tpch/sf10/q11.benchmark	3	0.081196
+benchmark/tpch/sf10/q11.benchmark	4	0.082214
+benchmark/tpch/sf10/q11.benchmark	5	0.081042
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.083522
+benchmark/tpch/sf10/q11.benchmark	2	0.082514
+benchmark/tpch/sf10/q11.benchmark	3	0.084606
+benchmark/tpch/sf10/q11.benchmark	4	0.084668
+benchmark/tpch/sf10/q11.benchmark	5	0.083182
+
+name	run	timing
+benchmark/tpch/sf10/q11.benchmark	1	0.091539
+benchmark/tpch/sf10/q11.benchmark	2	0.087392
+benchmark/tpch/sf10/q11.benchmark	3	0.089131
+benchmark/tpch/sf10/q11.benchmark	4	0.088743
+benchmark/tpch/sf10/q11.benchmark	5	0.088879
+
+confirm: benchmark/tpch/sf10/q11.benchmark: 40 pairs | median change -6.6% | faster
+name	run	timing
+benchmark/tpch/sf10/q12.benchmark	1	0.398888
+benchmark/tpch/sf10/q12.benchmark	2	0.394141
+benchmark/tpch/sf10/q12.benchmark	3	0.395262
+benchmark/tpch/sf10/q12.benchmark	4	0.397156
+benchmark/tpch/sf10/q12.benchmark	5	0.411549
+
+name	run	timing
+benchmark/tpch/sf10/q12.benchmark	1	0.402264
+benchmark/tpch/sf10/q12.benchmark	2	0.395005
+benchmark/tpch/sf10/q12.benchmark	3	0.397930
+benchmark/tpch/sf10/q12.benchmark	4	0.395082
+benchmark/tpch/sf10/q12.benchmark	5	0.394171
+
+name	run	timing
+benchmark/tpch/sf10/q12.benchmark	1	0.396462
+benchmark/tpch/sf10/q12.benchmark	2	0.420226
+benchmark/tpch/sf10/q12.benchmark	3	0.392041
+benchmark/tpch/sf10/q12.benchmark	4	0.402703
+benchmark/tpch/sf10/q12.benchmark	5	0.388542
+
+name	run	timing
+benchmark/tpch/sf10/q12.benchmark	1	0.398679
+benchmark/tpch/sf10/q12.benchmark	2	0.403508
+benchmark/tpch/sf10/q12.benchmark	3	0.387521
+benchmark/tpch/sf10/q12.benchmark	4	0.398491
+benchmark/tpch/sf10/q12.benchmark	5	0.390158
+
+initial: benchmark/tpch/sf10/q12.benchmark: 10 pairs | median change -0.5% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q13.benchmark	1	1.457392
+benchmark/tpch/sf10/q13.benchmark	2	1.451053
+benchmark/tpch/sf10/q13.benchmark	3	1.452479
+benchmark/tpch/sf10/q13.benchmark	4	1.455666
+benchmark/tpch/sf10/q13.benchmark	5	1.458326
+
+name	run	timing
+benchmark/tpch/sf10/q13.benchmark	1	1.467697
+benchmark/tpch/sf10/q13.benchmark	2	1.459953
+benchmark/tpch/sf10/q13.benchmark	3	1.461227
+benchmark/tpch/sf10/q13.benchmark	4	1.459303
+benchmark/tpch/sf10/q13.benchmark	5	1.461588
+
+name	run	timing
+benchmark/tpch/sf10/q13.benchmark	1	1.472145
+benchmark/tpch/sf10/q13.benchmark	2	1.469567
+benchmark/tpch/sf10/q13.benchmark	3	1.470173
+benchmark/tpch/sf10/q13.benchmark	4	1.468364
+benchmark/tpch/sf10/q13.benchmark	5	1.468963
+
+name	run	timing
+benchmark/tpch/sf10/q13.benchmark	1	1.460179
+benchmark/tpch/sf10/q13.benchmark	2	1.456288
+benchmark/tpch/sf10/q13.benchmark	3	1.452699
+benchmark/tpch/sf10/q13.benchmark	4	1.452744
+benchmark/tpch/sf10/q13.benchmark	5	1.456683
+
+initial: benchmark/tpch/sf10/q13.benchmark: 10 pairs | median change +0.8% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.360930
+benchmark/tpch/sf10/q14.benchmark	2	0.356353
+benchmark/tpch/sf10/q14.benchmark	3	0.354448
+benchmark/tpch/sf10/q14.benchmark	4	0.355029
+benchmark/tpch/sf10/q14.benchmark	5	0.353777
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.359477
+benchmark/tpch/sf10/q14.benchmark	2	0.354545
+benchmark/tpch/sf10/q14.benchmark	3	0.348853
+benchmark/tpch/sf10/q14.benchmark	4	0.366297
+benchmark/tpch/sf10/q14.benchmark	5	0.385543
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.389177
+benchmark/tpch/sf10/q14.benchmark	2	0.390749
+benchmark/tpch/sf10/q14.benchmark	3	0.393459
+benchmark/tpch/sf10/q14.benchmark	4	0.390640
+benchmark/tpch/sf10/q14.benchmark	5	0.385651
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.395894
+benchmark/tpch/sf10/q14.benchmark	2	0.390005
+benchmark/tpch/sf10/q14.benchmark	3	0.395691
+benchmark/tpch/sf10/q14.benchmark	4	0.392241
+benchmark/tpch/sf10/q14.benchmark	5	0.386847
+
+initial: benchmark/tpch/sf10/q14.benchmark: 10 pairs | median change +3.1% | confirming with 30 pairs
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.382533
+benchmark/tpch/sf10/q14.benchmark	2	0.383885
+benchmark/tpch/sf10/q14.benchmark	3	0.381494
+benchmark/tpch/sf10/q14.benchmark	4	0.389136
+benchmark/tpch/sf10/q14.benchmark	5	0.385525
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.400178
+benchmark/tpch/sf10/q14.benchmark	2	0.390101
+benchmark/tpch/sf10/q14.benchmark	3	0.388202
+benchmark/tpch/sf10/q14.benchmark	4	0.383456
+benchmark/tpch/sf10/q14.benchmark	5	0.385962
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.397272
+benchmark/tpch/sf10/q14.benchmark	2	0.396655
+benchmark/tpch/sf10/q14.benchmark	3	0.393814
+benchmark/tpch/sf10/q14.benchmark	4	0.401889
+benchmark/tpch/sf10/q14.benchmark	5	0.392666
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.353952
+benchmark/tpch/sf10/q14.benchmark	2	0.354056
+benchmark/tpch/sf10/q14.benchmark	3	0.355549
+benchmark/tpch/sf10/q14.benchmark	4	0.354525
+benchmark/tpch/sf10/q14.benchmark	5	0.358678
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.384549
+benchmark/tpch/sf10/q14.benchmark	2	0.381509
+benchmark/tpch/sf10/q14.benchmark	3	0.379628
+benchmark/tpch/sf10/q14.benchmark	4	0.378476
+benchmark/tpch/sf10/q14.benchmark	5	0.381709
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.387314
+benchmark/tpch/sf10/q14.benchmark	2	0.379805
+benchmark/tpch/sf10/q14.benchmark	3	0.386860
+benchmark/tpch/sf10/q14.benchmark	4	0.388855
+benchmark/tpch/sf10/q14.benchmark	5	0.390042
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.397562
+benchmark/tpch/sf10/q14.benchmark	2	0.392914
+benchmark/tpch/sf10/q14.benchmark	3	0.388392
+benchmark/tpch/sf10/q14.benchmark	4	0.391958
+benchmark/tpch/sf10/q14.benchmark	5	0.387202
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.389727
+benchmark/tpch/sf10/q14.benchmark	2	0.384596
+benchmark/tpch/sf10/q14.benchmark	3	0.389092
+benchmark/tpch/sf10/q14.benchmark	4	0.387358
+benchmark/tpch/sf10/q14.benchmark	5	0.385417
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.378440
+benchmark/tpch/sf10/q14.benchmark	2	0.377130
+benchmark/tpch/sf10/q14.benchmark	3	0.378580
+benchmark/tpch/sf10/q14.benchmark	4	0.381100
+benchmark/tpch/sf10/q14.benchmark	5	0.375925
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.381003
+benchmark/tpch/sf10/q14.benchmark	2	0.373491
+benchmark/tpch/sf10/q14.benchmark	3	0.376930
+benchmark/tpch/sf10/q14.benchmark	4	0.390729
+benchmark/tpch/sf10/q14.benchmark	5	0.388892
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.391518
+benchmark/tpch/sf10/q14.benchmark	2	0.388618
+benchmark/tpch/sf10/q14.benchmark	3	0.391703
+benchmark/tpch/sf10/q14.benchmark	4	0.387434
+benchmark/tpch/sf10/q14.benchmark	5	0.389184
+
+name	run	timing
+benchmark/tpch/sf10/q14.benchmark	1	0.390509
+benchmark/tpch/sf10/q14.benchmark	2	0.392303
+benchmark/tpch/sf10/q14.benchmark	3	0.384824
+benchmark/tpch/sf10/q14.benchmark	4	0.396220
+benchmark/tpch/sf10/q14.benchmark	5	0.393651
+
+confirm: benchmark/tpch/sf10/q14.benchmark: 30 pairs | median change +1.8% | within ±3%; no change
+name	run	timing
+benchmark/tpch/sf10/q15.benchmark	1	0.247241
+benchmark/tpch/sf10/q15.benchmark	2	0.238320
+benchmark/tpch/sf10/q15.benchmark	3	0.236285
+benchmark/tpch/sf10/q15.benchmark	4	0.236839
+benchmark/tpch/sf10/q15.benchmark	5	0.235785
+
+name	run	timing
+benchmark/tpch/sf10/q15.benchmark	1	0.242063
+benchmark/tpch/sf10/q15.benchmark	2	0.253120
+benchmark/tpch/sf10/q15.benchmark	3	0.235334
+benchmark/tpch/sf10/q15.benchmark	4	0.236926
+benchmark/tpch/sf10/q15.benchmark	5	0.236974
+
+name	run	timing
+benchmark/tpch/sf10/q15.benchmark	1	0.239826
+benchmark/tpch/sf10/q15.benchmark	2	0.243504
+benchmark/tpch/sf10/q15.benchmark	3	0.239528
+benchmark/tpch/sf10/q15.benchmark	4	0.238335
+benchmark/tpch/sf10/q15.benchmark	5	0.253185
+
+name	run	timing
+benchmark/tpch/sf10/q15.benchmark	1	0.240241
+benchmark/tpch/sf10/q15.benchmark	2	0.234525
+benchmark/tpch/sf10/q15.benchmark	3	0.240503
+benchmark/tpch/sf10/q15.benchmark	4	0.235442
+benchmark/tpch/sf10/q15.benchmark	5	0.231110
+
+initial: benchmark/tpch/sf10/q15.benchmark: 10 pairs | median change +1.3% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q16.benchmark	1	0.269250
+benchmark/tpch/sf10/q16.benchmark	2	0.265692
+benchmark/tpch/sf10/q16.benchmark	3	0.291115
+benchmark/tpch/sf10/q16.benchmark	4	0.264900
+benchmark/tpch/sf10/q16.benchmark	5	0.266874
+
+name	run	timing
+benchmark/tpch/sf10/q16.benchmark	1	0.271516
+benchmark/tpch/sf10/q16.benchmark	2	0.269365
+benchmark/tpch/sf10/q16.benchmark	3	0.292610
+benchmark/tpch/sf10/q16.benchmark	4	0.265373
+benchmark/tpch/sf10/q16.benchmark	5	0.266256
+
+name	run	timing
+benchmark/tpch/sf10/q16.benchmark	1	0.276135
+benchmark/tpch/sf10/q16.benchmark	2	0.275064
+benchmark/tpch/sf10/q16.benchmark	3	0.302060
+benchmark/tpch/sf10/q16.benchmark	4	0.266798
+benchmark/tpch/sf10/q16.benchmark	5	0.265272
+
+name	run	timing
+benchmark/tpch/sf10/q16.benchmark	1	0.264518
+benchmark/tpch/sf10/q16.benchmark	2	0.260817
+benchmark/tpch/sf10/q16.benchmark	3	0.287847
+benchmark/tpch/sf10/q16.benchmark	4	0.259526
+benchmark/tpch/sf10/q16.benchmark	5	0.261886
+
+initial: benchmark/tpch/sf10/q16.benchmark: 10 pairs | median change +1.9% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q17.benchmark	1	0.378437
+benchmark/tpch/sf10/q17.benchmark	2	0.378532
+benchmark/tpch/sf10/q17.benchmark	3	0.375160
+benchmark/tpch/sf10/q17.benchmark	4	0.380670
+benchmark/tpch/sf10/q17.benchmark	5	0.367505
+
+name	run	timing
+benchmark/tpch/sf10/q17.benchmark	1	0.361987
+benchmark/tpch/sf10/q17.benchmark	2	0.358550
+benchmark/tpch/sf10/q17.benchmark	3	0.359727
+benchmark/tpch/sf10/q17.benchmark	4	0.359235
+benchmark/tpch/sf10/q17.benchmark	5	0.391432
+
+name	run	timing
+benchmark/tpch/sf10/q17.benchmark	1	0.378555
+benchmark/tpch/sf10/q17.benchmark	2	0.371967
+benchmark/tpch/sf10/q17.benchmark	3	0.365298
+benchmark/tpch/sf10/q17.benchmark	4	0.371838
+benchmark/tpch/sf10/q17.benchmark	5	0.373596
+
+name	run	timing
+benchmark/tpch/sf10/q17.benchmark	1	0.365779
+benchmark/tpch/sf10/q17.benchmark	2	0.364670
+benchmark/tpch/sf10/q17.benchmark	3	0.364717
+benchmark/tpch/sf10/q17.benchmark	4	0.364620
+benchmark/tpch/sf10/q17.benchmark	5	0.366896
+
+initial: benchmark/tpch/sf10/q17.benchmark: 10 pairs | median change +0.4% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.075992
+benchmark/tpch/sf10/q18.benchmark	2	2.068390
+benchmark/tpch/sf10/q18.benchmark	3	2.079813
+benchmark/tpch/sf10/q18.benchmark	4	2.077101
+benchmark/tpch/sf10/q18.benchmark	5	2.076247
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.019213
+benchmark/tpch/sf10/q18.benchmark	2	2.002613
+benchmark/tpch/sf10/q18.benchmark	3	2.112205
+benchmark/tpch/sf10/q18.benchmark	4	2.040609
+benchmark/tpch/sf10/q18.benchmark	5	2.057008
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.016792
+benchmark/tpch/sf10/q18.benchmark	2	2.012890
+benchmark/tpch/sf10/q18.benchmark	3	1.992873
+benchmark/tpch/sf10/q18.benchmark	4	1.979673
+benchmark/tpch/sf10/q18.benchmark	5	1.984814
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.125373
+benchmark/tpch/sf10/q18.benchmark	2	2.094538
+benchmark/tpch/sf10/q18.benchmark	3	2.098144
+benchmark/tpch/sf10/q18.benchmark	4	2.095311
+benchmark/tpch/sf10/q18.benchmark	5	2.080823
+
+initial: benchmark/tpch/sf10/q18.benchmark: 10 pairs | median change -3.1% | confirming with 30 pairs
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.142014
+benchmark/tpch/sf10/q18.benchmark	2	2.394558
+benchmark/tpch/sf10/q18.benchmark	3	2.225445
+benchmark/tpch/sf10/q18.benchmark	4	2.222014
+benchmark/tpch/sf10/q18.benchmark	5	2.192503
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.032300
+benchmark/tpch/sf10/q18.benchmark	2	2.032009
+benchmark/tpch/sf10/q18.benchmark	3	1.979783
+benchmark/tpch/sf10/q18.benchmark	4	1.997858
+benchmark/tpch/sf10/q18.benchmark	5	1.998045
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.011057
+benchmark/tpch/sf10/q18.benchmark	2	2.013505
+benchmark/tpch/sf10/q18.benchmark	3	2.011636
+benchmark/tpch/sf10/q18.benchmark	4	2.016393
+benchmark/tpch/sf10/q18.benchmark	5	2.008950
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.042391
+benchmark/tpch/sf10/q18.benchmark	2	2.038904
+benchmark/tpch/sf10/q18.benchmark	3	2.039530
+benchmark/tpch/sf10/q18.benchmark	4	2.040895
+benchmark/tpch/sf10/q18.benchmark	5	2.042708
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.088268
+benchmark/tpch/sf10/q18.benchmark	2	2.073986
+benchmark/tpch/sf10/q18.benchmark	3	2.083778
+benchmark/tpch/sf10/q18.benchmark	4	2.109772
+benchmark/tpch/sf10/q18.benchmark	5	2.437053
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.248414
+benchmark/tpch/sf10/q18.benchmark	2	2.189303
+benchmark/tpch/sf10/q18.benchmark	3	2.110234
+benchmark/tpch/sf10/q18.benchmark	4	2.061449
+benchmark/tpch/sf10/q18.benchmark	5	2.088251
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.031408
+benchmark/tpch/sf10/q18.benchmark	2	2.025120
+benchmark/tpch/sf10/q18.benchmark	3	2.015866
+benchmark/tpch/sf10/q18.benchmark	4	2.027094
+benchmark/tpch/sf10/q18.benchmark	5	2.033616
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.037043
+benchmark/tpch/sf10/q18.benchmark	2	2.034347
+benchmark/tpch/sf10/q18.benchmark	3	2.048091
+benchmark/tpch/sf10/q18.benchmark	4	2.034557
+benchmark/tpch/sf10/q18.benchmark	5	2.040682
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.125313
+benchmark/tpch/sf10/q18.benchmark	2	2.120034
+benchmark/tpch/sf10/q18.benchmark	3	2.126835
+benchmark/tpch/sf10/q18.benchmark	4	2.131112
+benchmark/tpch/sf10/q18.benchmark	5	2.122391
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.037199
+benchmark/tpch/sf10/q18.benchmark	2	2.038048
+benchmark/tpch/sf10/q18.benchmark	3	2.049192
+benchmark/tpch/sf10/q18.benchmark	4	2.041948
+benchmark/tpch/sf10/q18.benchmark	5	2.064872
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.032178
+benchmark/tpch/sf10/q18.benchmark	2	2.021979
+benchmark/tpch/sf10/q18.benchmark	3	2.033430
+benchmark/tpch/sf10/q18.benchmark	4	2.032373
+benchmark/tpch/sf10/q18.benchmark	5	2.028124
+
+name	run	timing
+benchmark/tpch/sf10/q18.benchmark	1	2.081739
+benchmark/tpch/sf10/q18.benchmark	2	2.069544
+benchmark/tpch/sf10/q18.benchmark	3	2.077022
+benchmark/tpch/sf10/q18.benchmark	4	2.085361
+benchmark/tpch/sf10/q18.benchmark	5	2.085582
+
+confirm: benchmark/tpch/sf10/q18.benchmark: 30 pairs | median change -2.5% | within ±3%; no change
+name	run	timing
+benchmark/tpch/sf10/q19.benchmark	1	0.296471
+benchmark/tpch/sf10/q19.benchmark	2	0.302122
+benchmark/tpch/sf10/q19.benchmark	3	0.293173
+benchmark/tpch/sf10/q19.benchmark	4	0.314786
+benchmark/tpch/sf10/q19.benchmark	5	0.296338
+
+name	run	timing
+benchmark/tpch/sf10/q19.benchmark	1	0.305270
+benchmark/tpch/sf10/q19.benchmark	2	0.310917
+benchmark/tpch/sf10/q19.benchmark	3	0.303047
+benchmark/tpch/sf10/q19.benchmark	4	0.302502
+benchmark/tpch/sf10/q19.benchmark	5	0.302861
+
+name	run	timing
+benchmark/tpch/sf10/q19.benchmark	1	0.302412
+benchmark/tpch/sf10/q19.benchmark	2	0.304473
+benchmark/tpch/sf10/q19.benchmark	3	0.308125
+benchmark/tpch/sf10/q19.benchmark	4	0.306091
+benchmark/tpch/sf10/q19.benchmark	5	0.305160
+
+name	run	timing
+benchmark/tpch/sf10/q19.benchmark	1	0.299232
+benchmark/tpch/sf10/q19.benchmark	2	0.293184
+benchmark/tpch/sf10/q19.benchmark	3	0.302987
+benchmark/tpch/sf10/q19.benchmark	4	0.293493
+benchmark/tpch/sf10/q19.benchmark	5	0.301382
+
+initial: benchmark/tpch/sf10/q19.benchmark: 10 pairs | median change +2.3% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q20.benchmark	1	0.393422
+benchmark/tpch/sf10/q20.benchmark	2	0.388093
+benchmark/tpch/sf10/q20.benchmark	3	0.393187
+benchmark/tpch/sf10/q20.benchmark	4	0.391938
+benchmark/tpch/sf10/q20.benchmark	5	0.389668
+
+name	run	timing
+benchmark/tpch/sf10/q20.benchmark	1	0.397700
+benchmark/tpch/sf10/q20.benchmark	2	0.393455
+benchmark/tpch/sf10/q20.benchmark	3	0.392376
+benchmark/tpch/sf10/q20.benchmark	4	0.391266
+benchmark/tpch/sf10/q20.benchmark	5	0.394011
+
+name	run	timing
+benchmark/tpch/sf10/q20.benchmark	1	0.391796
+benchmark/tpch/sf10/q20.benchmark	2	0.390016
+benchmark/tpch/sf10/q20.benchmark	3	0.392195
+benchmark/tpch/sf10/q20.benchmark	4	0.393818
+benchmark/tpch/sf10/q20.benchmark	5	0.398938
+
+name	run	timing
+benchmark/tpch/sf10/q20.benchmark	1	0.394199
+benchmark/tpch/sf10/q20.benchmark	2	0.395253
+benchmark/tpch/sf10/q20.benchmark	3	0.394738
+benchmark/tpch/sf10/q20.benchmark	4	0.392916
+benchmark/tpch/sf10/q20.benchmark	5	0.395758
+
+initial: benchmark/tpch/sf10/q20.benchmark: 10 pairs | median change -0.1% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q21.benchmark	1	1.106718
+benchmark/tpch/sf10/q21.benchmark	2	1.102710
+benchmark/tpch/sf10/q21.benchmark	3	1.106845
+benchmark/tpch/sf10/q21.benchmark	4	1.100438
+benchmark/tpch/sf10/q21.benchmark	5	1.104545
+
+name	run	timing
+benchmark/tpch/sf10/q21.benchmark	1	1.113997
+benchmark/tpch/sf10/q21.benchmark	2	1.108821
+benchmark/tpch/sf10/q21.benchmark	3	1.104616
+benchmark/tpch/sf10/q21.benchmark	4	1.103634
+benchmark/tpch/sf10/q21.benchmark	5	1.103415
+
+name	run	timing
+benchmark/tpch/sf10/q21.benchmark	1	1.063844
+benchmark/tpch/sf10/q21.benchmark	2	1.055249
+benchmark/tpch/sf10/q21.benchmark	3	1.059628
+benchmark/tpch/sf10/q21.benchmark	4	1.064856
+benchmark/tpch/sf10/q21.benchmark	5	1.065740
+
+name	run	timing
+benchmark/tpch/sf10/q21.benchmark	1	1.095837
+benchmark/tpch/sf10/q21.benchmark	2	1.096278
+benchmark/tpch/sf10/q21.benchmark	3	1.106679
+benchmark/tpch/sf10/q21.benchmark	4	1.111205
+benchmark/tpch/sf10/q21.benchmark	5	1.096897
+
+initial: benchmark/tpch/sf10/q21.benchmark: 10 pairs | median change -1.7% | within ±3%; done
+name	run	timing
+benchmark/tpch/sf10/q22.benchmark	1	0.285488
+benchmark/tpch/sf10/q22.benchmark	2	0.280591
+benchmark/tpch/sf10/q22.benchmark	3	0.298493
+benchmark/tpch/sf10/q22.benchmark	4	0.280445
+benchmark/tpch/sf10/q22.benchmark	5	0.282773
+
+name	run	timing
+benchmark/tpch/sf10/q22.benchmark	1	0.291983
+benchmark/tpch/sf10/q22.benchmark	2	0.287229
+benchmark/tpch/sf10/q22.benchmark	3	0.305343
+benchmark/tpch/sf10/q22.benchmark	4	0.287886
+benchmark/tpch/sf10/q22.benchmark	5	0.285655
+
+name	run	timing
+benchmark/tpch/sf10/q22.benchmark	1	0.291913
+benchmark/tpch/sf10/q22.benchmark	2	0.280921
+benchmark/tpch/sf10/q22.benchmark	3	0.302596
+benchmark/tpch/sf10/q22.benchmark	4	0.285663
+benchmark/tpch/sf10/q22.benchmark	5	0.286589
+
+name	run	timing
+benchmark/tpch/sf10/q22.benchmark	1	0.291845
+benchmark/tpch/sf10/q22.benchmark	2	0.285274
+benchmark/tpch/sf10/q22.benchmark	3	0.298137
+benchmark/tpch/sf10/q22.benchmark	4	0.288756
+benchmark/tpch/sf10/q22.benchmark	5	0.285570
+
+initial: benchmark/tpch/sf10/q22.benchmark: 10 pairs | median change +0.7% | within ±3%; done
+
+[90msuite: benchmark/tpch/sf10/ (22 benchmarks)[0m
+[90msampling: adaptive; 10 initial pairs, then 30–100 confirmation pairs outside ±3%[0m
+[90mquery regression: median change ≥ +10.0% (warning)[0m
+[90mCI failure: geomean change ≥ +10.0% or ≥ +50.0 ms[0m
+
+[90mUNCHANGED (±3%)[0m
+[90m16 benchmarks[0m
+
+FASTER
+benchmark  base median                   PR median                     delta median        runs
+---------  ----------------------------  ----------------------------  ------------------  ----
+q03        473.5 ms [90m[414.7 ms…486.9 ms][0m  457.0 ms [90m[420.9 ms…482.0 ms][0m  [32m -16.5 ms ( -3.5%)[0m    40
+q11         88.3 ms [90m[ 83.5 ms… 92.5 ms][0m   82.5 ms [90m[ 79.3 ms… 85.2 ms][0m  [32m  -5.8 ms ( -6.6%)[0m    50
+
+SLOWER (+3%…<+10%)
+benchmark  base median                   PR median                     delta median        runs
+---------  ----------------------------  ----------------------------  ------------------  ----
+q01        606.9 ms [90m[590.8 ms…661.5 ms][0m  629.7 ms [90m[596.0 ms…664.2 ms][0m  [31m +22.8 ms ( +3.8%)[0m    40
+q02         54.0 ms [90m[ 48.3 ms… 59.0 ms][0m   58.0 ms [90m[ 54.5 ms… 63.6 ms][0m  [31m  +4.0 ms ( +7.4%)[0m    70
+
+REGRESSIONS (≥+10%)
+benchmark  base median                   PR median                     delta median        runs
+---------  ----------------------------  ----------------------------  ------------------  ----
+q09          1.7 s  [90m[  1.6 s …  1.7 s ][0m    2.0 s  [90m[  2.0 s …  2.3 s ][0m  [31m+304.7 ms (+18.0%)[0m    40
+q10        653.2 ms [90m[638.8 ms…717.3 ms][0m  860.7 ms [90m[843.6 ms…902.9 ms][0m  [31m+207.6 ms (+31.8%)[0m    40
+
+geomean: 411.7 ms -> 422.5 ms  [31m+10.8 ms (+2.6%)[0m  [90m(initial 10 samples)[0m
+result: [32mpassed[0m; [33m2 query regressions[0m

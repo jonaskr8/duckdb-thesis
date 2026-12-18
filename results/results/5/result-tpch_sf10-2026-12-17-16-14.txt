@@ -1,0 +1,14 @@
+benchmark cache: isolated Base and PR directories
+Traceback (most recent call last):
+  File "/home/kraeher/thesis/benchmarks/jonaskr8-05-common-subplan-before-column-pruning/old/duckdb-thesis/scripts/regression/test_runner.py", line 1008, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/kraeher/thesis/benchmarks/jonaskr8-05-common-subplan-before-column-pruning/old/duckdb-thesis/scripts/regression/test_runner.py", line 925, in main
+    old_runner = BenchmarkRunner(
+                 ^^^^^^^^^^^^^^^^
+  File "/home/kraeher/thesis/benchmarks/jonaskr8-05-common-subplan-before-column-pruning/old/duckdb-thesis/scripts/regression/benchmark.py", line 104, in __init__
+    self.extension_directory = find_extension_directory(path)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kraeher/thesis/benchmarks/jonaskr8-05-common-subplan-before-column-pruning/old/duckdb-thesis/scripts/regression/benchmark.py", line 57, in find_extension_directory
+    raise ValueError(f"Found multiple extension directories for {runner_path}: {directories}")
+ValueError: Found multiple extension directories for build/release/benchmark/benchmark_runner: /home/kraeher/thesis/benchmarks/jonaskr8-05-common-subplan-before-column-pruning/old/duckdb-thesis/build/release/repository/2b76188311/linux_amd64, /home/kraeher/thesis/benchmarks/jonaskr8-05-common-subplan-before-column-pruning/old/duckdb-thesis/build/release/repository/aceb4059f4/linux_amd64
